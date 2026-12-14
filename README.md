@@ -20,7 +20,7 @@ Agent stats dashboard that displays department and agent level performance stati
 
 ### Headcount and Attrition:
 
-**[Under Construction]**
+This dashboard provides a high-level overview of Contact Center staff, which includes average tenure, monthly attrition percentage, headcount broken out by job title, active schedules, and finally the allotment of available licenses for Glance; a product to provide remote desktop support.  
 
 ![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Headcount%20and%20Attrition.png)
 
@@ -28,9 +28,9 @@ Agent stats dashboard that displays department and agent level performance stati
 
 ### Subscription Management Report:
 
-[Under Construction]
+The subscription management report is a massive report. While the report features pivot charts and slicers, the collection of data is done on a separate spreadsheet that houses a data for a rolling 25 months; leading to more than 40,000 rows of data.
 
-![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg)
+![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg)
 
 ### Split Skill Reporting:
 
@@ -40,9 +40,9 @@ Agent stats dashboard that displays department and agent level performance stati
 
 ### Presentations
 
-## Adverse Reactions PPTX
+## Adverse Reactions PPTX:
 
-[Under Construction]
+The Adverse Reaction report built in Excel and then linked to PowerPoint. 
 
 ![Adverse Reactions](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Adverse%20Reaction%2C%20L2%20Escalations%2C%20and%20Safety%20Call.jpg)
 
