@@ -9,20 +9,20 @@ I am experienced in Workforce Management reporting and passionate about building
 
 The Attendance Line Tracking workbook does more than just track attendance events; it also contains a point system to ease the burden of supervisors' manually tracking it separately. This workbook features a dashboard that summarizes all attendance information by agent and is automated from a single dropdown menu.
 
-![Attendance Line Tracking](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Attendance%20Line%20Tracking.jpg)
+![Attendance Line Tracking](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Attendance%20Line%20Tracking.jpg)
 
 ## Customer Care Stats Dashboard:
 
 Agent stats dashboard that displays department and agent level performance statistics. This dashboard is dynamic; allowing easy comparisons between agents, teams, and country. Utilizing the week ending drop down menu will change the data based on the date chosen. This dashboard is heavily dependent on Pivot table and slicers for the final output. However, the collection of data comes from multiple resources that are brought together by advanced array formulas that utilizes sumifs, countifs,  averageifs , concatenante, and Vlookup.
 
-![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
+![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
 
 
 ## Headcount and Attrition:
 
 **[Under Construction]**
 
-![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Dashboards/blob/main/Headcount%20and%20Attrition.png)
+![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Headcount%20and%20Attrition.png)
 
 # Reports
 
@@ -30,7 +30,7 @@ Agent stats dashboard that displays department and agent level performance stati
 
 [Under Construction]
 
-![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Dashboards-and-Reports/blob/main/Subscription%20Cancelation%20Report.jpg)
+![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg)
 
 ## Split Skill Reporting:
 
@@ -42,7 +42,7 @@ Agent stats dashboard that displays department and agent level performance stati
 
 [Under Construction]
 
-![Adverse Reactions](https://github.com/Reporting-Analytics-Professional/Presentations/blob/main/Adverse%20Reaction%2C%20L2%20Escalations%2C%20and%20Safety%20Call.jpg)
+![Adverse Reactions](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Adverse%20Reaction%2C%20L2%20Escalations%2C%20and%20Safety%20Call.jpg)
 
 # Templates
 
