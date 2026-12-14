@@ -11,34 +11,34 @@ The Attendance Line Tracking workbook does more than just track attendance event
 
 ![Attendance Line Tracking](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Attendance%20Line%20Tracking.jpg)
 
-## Customer Care Stats Dashboard:
+### Customer Care Stats Dashboard:
 
 Agent stats dashboard that displays department and agent level performance statistics. This dashboard is dynamic; allowing easy comparisons between agents, teams, and country. Utilizing the week ending drop down menu will change the data based on the date chosen. This dashboard is heavily dependent on Pivot table and slicers for the final output. However, the collection of data comes from multiple resources that are brought together by advanced array formulas that utilizes sumifs, countifs,  averageifs , concatenante, and Vlookup.
 
 ![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Customer%20Care%20Stats%20Dashboard.jpg)
 
 
-## Headcount and Attrition:
+### Headcount and Attrition:
 
 **[Under Construction]**
 
 ![Headcount and Attrition](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Headcount%20and%20Attrition.png)
 
-# Reports
+## Reports
 
-## Subscription Management Report:
+### Subscription Management Report:
 
 [Under Construction]
 
 ![Customer Care Stats Dashboard](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Subscription%20Cancelation%20Report.jpg)
 
-## Split Skill Reporting:
+### Split Skill Reporting:
 
 [Under Construction]
 
-# Templates
+### Templates
 
-# Presentations
+### Presentations
 
 ## Adverse Reactions PPTX
 
